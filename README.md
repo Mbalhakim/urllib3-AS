@@ -21,7 +21,7 @@ Python ecosystem already uses urllib3 and you should too.
 urllib3 brings many critical features that are missing from the Python
 standard libraries:
 
-- Thread safety.
+- Thread safety. test pipeline
 - Connection pooling.
 - Client-side SSL/TLS verification.
 - File uploads with multipart encoding.
